@@ -23,7 +23,23 @@ export default function Artigo() {
           <p className="text-gray-600">O erro mais frequente e dividir pela quantidade de notas em vez de dividir pela soma dos pesos. Outro erro comum e confundir peso com nota: o peso e a importancia da avaliacao, nao a nota obtida. Tambem e importante verificar se os pesos estao na mesma escala (todos em creditos, ou todos em percentual).</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Calcule sua media agora</h2>
           <p className="text-gray-600">Use a <Link href="/media-ponderada" className="text-emerald-600 hover:underline">Calculadora de Media Ponderada</Link> do NotaFacil para calcular instantaneamente. Basta adicionar suas materias, notas e pesos. Gratuita, sem cadastro, direto no navegador.</p>
-        </article>
+        
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-emerald-50 rounded-xl border border-emerald-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
+            </a>
+            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              DataFacil <span className="text-gray-400">- Calculadoras de datas</span>
+            </a>
+            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              TextoFacil <span className="text-gray-400">- Ferramentas de texto</span>
+            </a>
+          </div>
+        </div>
+      </article>
         <MultiAd />
         <div className="mt-8"><Link href="/blog/nota-enem-como-funciona-tri" className="text-emerald-600 hover:underline text-sm">Proximo: Nota do ENEM e TRI &rarr;</Link></div>
       </div>

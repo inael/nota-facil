@@ -21,7 +21,23 @@ export default function Artigo() {
           <p className="text-gray-600">Primeira estrategia: priorize as disciplinas com mais creditos, pois elas tem maior impacto. Segunda: evite trancar disciplinas em que voce ja tem nota boa, pois a nota so conta se voce concluir. Terceira: cuidado com reprovacoes, especialmente em disciplinas pesadas, pois a nota zero com muitos creditos derruba drasticamente o CR. Quarta: se sua universidade permite refazer disciplinas para melhorar nota, considere refazer aquelas com muitos creditos e nota baixa.</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Calcule agora</h2>
           <p className="text-gray-600">Use a <Link href="/coeficiente-rendimento" className="text-emerald-600 hover:underline">Calculadora de CR/CRA</Link> do NotaFacil. Adicione suas disciplinas com notas e creditos e veja seu coeficiente instantaneamente. Gratuito e sem cadastro.</p>
-        </article>
+        
+        {/* Ferramentas relacionadas */}
+        <div className="mt-8 p-6 bg-emerald-50 rounded-xl border border-emerald-200">
+          <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
+          <div className="flex flex-wrap gap-2">
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
+            </a>
+            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              DataFacil <span className="text-gray-400">- Calculadoras de datas</span>
+            </a>
+            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+              TextoFacil <span className="text-gray-400">- Ferramentas de texto</span>
+            </a>
+          </div>
+        </div>
+      </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
           <Link href="/blog/nota-enem-como-funciona-tri" className="text-emerald-600 hover:underline text-sm">&larr; Anterior: TRI do ENEM</Link>
