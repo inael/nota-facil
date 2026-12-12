@@ -18,7 +18,7 @@ export default function Termos() {
         <h2 className="text-lg font-bold text-gray-900">5. Propriedade Intelectual</h2>
         <p>Todo o conteudo do site e protegido por direitos autorais.</p>
         <h2 className="text-lg font-bold text-gray-900">6. Contato</h2>
-        <p><span className="text-emerald-600">contato@notafacil.com.br</span></p>
+        <p><span className="text-emerald-600">contato@nota.itbooster.com.br</span></p>
       </div>
     </div>
   );

@@ -14,7 +14,7 @@ export default function Blog() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "Blog",
-        name: "Blog NotaFacil", url: "https://nota-facil.pages.dev/blog",
+        name: "Blog NotaFacil", url: "https://nota.itbooster.com.br/blog",
         description: "Artigos sobre calculadoras academicas, notas, ENEM e vida universitaria.",
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">

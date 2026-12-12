@@ -20,7 +20,7 @@ export default function Sobre() {
         <h2 className="text-xl font-bold text-gray-900">Privacidade</h2>
         <p>Todas as calculadoras funcionam 100% no navegador. Nenhum dado e enviado para servidores ou armazenado.</p>
         <h2 className="text-xl font-bold text-gray-900">Contato</h2>
-        <p>Duvidas ou sugestoes: <span className="text-emerald-600">contato@notafacil.com.br</span></p>
+        <p>Duvidas ou sugestoes: <span className="text-emerald-600">contato@nota.itbooster.com.br</span></p>
       </div>
       <MultiAd />
     </div>

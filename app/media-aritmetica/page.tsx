@@ -27,7 +27,7 @@ export default function MediaAritmetica() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Calculadora de Media Aritmetica", url: "https://nota-facil.pages.dev/media-aritmetica",
+        name: "Calculadora de Media Aritmetica", url: "https://nota.itbooster.com.br/media-aritmetica",
         applicationCategory: "EducationalApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

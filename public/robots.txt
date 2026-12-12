@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nota-facil.pages.dev/sitemap.xml
+Sitemap: https://nota.itbooster.com.br/sitemap.xml

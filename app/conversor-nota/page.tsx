@@ -50,7 +50,7 @@ export default function ConversorNota() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Conversor de Notas", url: "https://nota-facil.pages.dev/conversor-nota",
+        name: "Conversor de Notas", url: "https://nota.itbooster.com.br/conversor-nota",
         applicationCategory: "EducationalApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

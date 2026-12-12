@@ -42,7 +42,7 @@ export default function NotaEnem() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Simulador de Nota ENEM", url: "https://nota-facil.pages.dev/nota-enem",
+        name: "Simulador de Nota ENEM", url: "https://nota.itbooster.com.br/nota-enem",
         applicationCategory: "EducationalApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

@@ -33,7 +33,7 @@ export default function CoeficienteRendimento() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Calculadora de CR/CRA", url: "https://nota-facil.pages.dev/coeficiente-rendimento",
+        name: "Calculadora de CR/CRA", url: "https://nota.itbooster.com.br/coeficiente-rendimento",
         applicationCategory: "EducationalApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

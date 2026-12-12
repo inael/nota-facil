@@ -16,7 +16,7 @@ export default function Privacidade() {
         <h2 className="text-lg font-bold text-gray-900">4. Dados Calculados</h2>
         <p>As notas e medias calculadas existem apenas no seu navegador durante a sessao. Nada e armazenado ou transmitido.</p>
         <h2 className="text-lg font-bold text-gray-900">5. LGPD</h2>
-        <p>Em conformidade com a Lei 13.709/2018, nao realizamos tratamento de dados pessoais. Contato: <span className="text-emerald-600">contato@notafacil.com.br</span>.</p>
+        <p>Em conformidade com a Lei 13.709/2018, nao realizamos tratamento de dados pessoais. Contato: <span className="text-emerald-600">contato@nota.itbooster.com.br</span>.</p>
       </div>
     </div>
   );

@@ -32,7 +32,7 @@ export default function MediaPonderada() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
         "@context": "https://schema.org", "@type": "WebApplication",
-        name: "Calculadora de Media Ponderada", url: "https://nota-facil.pages.dev/media-ponderada",
+        name: "Calculadora de Media Ponderada", url: "https://nota.itbooster.com.br/media-ponderada",
         applicationCategory: "EducationalApplication", operatingSystem: "Web",
         offers: { "@type": "Offer", price: "0", priceCurrency: "BRL" },
       }) }} />

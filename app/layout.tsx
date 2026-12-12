@@ -14,14 +14,15 @@ export const metadata: Metadata = {
   openGraph: {
     title: "NotaFacil - Calculadoras Academicas Online Gratis",
     description: "Calculadoras academicas gratuitas: media ponderada, nota ENEM, CR/CRA, conversor de notas. Sem cadastro.",
-    url: "https://nota-facil.pages.dev",
+    url: "https://nota.itbooster.com.br",
     siteName: "NotaFacil",
     locale: "pt_BR",
     type: "website",
   },
   twitter: { card: "summary_large_image", title: "NotaFacil - Calculadoras Academicas Online", description: "Calcule medias, simule notas do ENEM e muito mais. Gratis." },
   robots: { index: true, follow: true },
-  alternates: { canonical: "https://nota-facil.pages.dev" },
+  metadataBase: new URL("https://nota.itbooster.com.br"),
+  alternates: { canonical: "/" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
@@ -33,10 +34,10 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: 'window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-PWWWYZNG3G");' }} />
         <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6549371812887411" crossOrigin="anonymous" />
         <link rel="dns-prefetch" href="https://pagead2.googlesyndication.com" />
-        <link rel="alternate" hrefLang="pt-BR" href="https://nota-facil.pages.dev" />
+        <link rel="alternate" hrefLang="pt-BR" href="https://nota.itbooster.com.br" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({
           "@context": "https://schema.org", "@type": "Organization",
-          name: "NotaFacil", url: "https://nota-facil.pages.dev",
+          name: "NotaFacil", url: "https://nota.itbooster.com.br",
           description: "Calculadoras academicas online gratuitas para estudantes brasileiros.",
         }) }} />
       </head>
