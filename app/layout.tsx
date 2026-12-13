@@ -41,7 +41,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           description: "Calculadoras academicas online gratuitas para estudantes brasileiros.",
         }) }} />
       </head>
-      <body className={`${inter.className} bg-gray-50 text-gray-900 min-h-screen flex flex-col`}>
+      <body className={`${inter.className} bg-white text-gray-900 min-h-screen flex flex-col`}>
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />

@@ -6,7 +6,7 @@ export default function Artigo() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: "Sistemas de Notas: Brasil vs EUA", datePublished: "2026-11-20", author: { "@type": "Organization", name: "NotaFacil" } }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
-        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <Link href="/blog" className="hover:text-emerald-600">Blog</Link> &gt; <span className="text-gray-700">Brasil vs EUA</span></nav>
+        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Brasil vs EUA</span></nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">20/11/2026</time>
           <h1 className="text-3xl font-bold mt-2 mb-4">Sistemas de Notas: Comparando Brasil e Estados Unidos</h1>
@@ -32,12 +32,12 @@ export default function Artigo() {
           <p className="text-gray-600">Nao existe uma conversao oficial universal entre os sistemas. Cada universidade americana pode ter seus proprios criterios de conversao para notas estrangeiras. Ao se candidatar para programas no exterior, e importante verificar os criterios especificos da instituicao. Alguns programas pedem que voce envie o historico escolar oficial com as notas originais, e eles mesmos fazem a conversao internamente.</p>
           <p className="text-gray-600">Servicos como WES (World Education Services) oferecem avaliacao oficial de credenciais internacionais, convertendo seu historico brasileiro para o padrao americano. Muitas universidades exigem essa avaliacao oficial.</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Converta suas notas</h2>
-          <p className="text-gray-600">Use o <Link href="/conversor-nota" className="text-emerald-600 hover:underline">Conversor de Notas</Link> do NotaFacil para converter instantaneamente entre os sistemas brasileiro (0-10, 0-100), americano (A-F) e conceito. Gratuito e sem cadastro.</p>
+          <p className="text-gray-600">Use o <Link href="/conversor-nota" className="text-amber-600 hover:underline">Conversor de Notas</Link> do NotaFacil para converter instantaneamente entre os sistemas brasileiro (0-10, 0-100), americano (A-F) e conceito. Gratuito e sem cadastro.</p>
         </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/coeficiente-rendimento-o-que-e" className="text-emerald-600 hover:underline text-sm">&larr; Anterior: CR/CRA</Link>
-          <Link href="/blog/como-passar-na-prova-final" className="text-emerald-600 hover:underline text-sm">Proximo: Prova Final &rarr;</Link>
+          <Link href="/blog/coeficiente-rendimento-o-que-e" className="text-amber-600 hover:underline text-sm">&larr; Anterior: CR/CRA</Link>
+          <Link href="/blog/como-passar-na-prova-final" className="text-amber-600 hover:underline text-sm">Proximo: Prova Final &rarr;</Link>
         </div>
       </div>
     </>

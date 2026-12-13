@@ -6,7 +6,7 @@ export default function Artigo() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: "Como Passar na Prova Final: Estrategias e Calculo", datePublished: "2026-11-15", author: { "@type": "Organization", name: "NotaFacil" } }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
-        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <Link href="/blog" className="hover:text-emerald-600">Blog</Link> &gt; <span className="text-gray-700">Prova Final</span></nav>
+        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Prova Final</span></nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">15/11/2026</time>
           <h1 className="text-3xl font-bold mt-2 mb-4">Como Passar na Prova Final: Estrategias e Calculo da Nota Necessaria</h1>
@@ -22,10 +22,10 @@ export default function Artigo() {
           <h2 className="text-xl font-bold text-gray-900 mt-6">Quando vale a pena fazer a prova final?</h2>
           <p className="text-gray-600">Se a nota necessaria for maior que 10, matematicamente e impossivel passar e voce ja esta reprovado por nota. Se for entre 8 e 10, e dificil mas possivel com muito estudo focado. Se for 7 ou menos, suas chances sao boas com preparacao adequada. Use o simulador para saber exatamente onde voce esta antes de entrar em panico.</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Simule agora</h2>
-          <p className="text-gray-600">Use o <Link href="/simulador-aprovacao" className="text-emerald-600 hover:underline">Simulador de Aprovacao</Link> do NotaFacil para calcular exatamente quanto voce precisa na prova final. Ele tambem verifica sua frequencia. Gratuito, sem cadastro.</p>
+          <p className="text-gray-600">Use o <Link href="/simulador-aprovacao" className="text-amber-600 hover:underline">Simulador de Aprovacao</Link> do NotaFacil para calcular exatamente quanto voce precisa na prova final. Ele tambem verifica sua frequencia. Gratuito, sem cadastro.</p>
         </article>
         <MultiAd />
-        <div className="mt-8"><Link href="/blog/sistemas-notas-brasil-eua" className="text-emerald-600 hover:underline text-sm">&larr; Anterior: Brasil vs EUA</Link></div>
+        <div className="mt-8"><Link href="/blog/sistemas-notas-brasil-eua" className="text-amber-600 hover:underline text-sm">&larr; Anterior: Brasil vs EUA</Link></div>
       </div>
     </>
   );

@@ -3,7 +3,7 @@ import Link from "next/link";
 export default function Privacidade() {
   return (
     <div className="max-w-2xl mx-auto px-4 py-10">
-      <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Privacidade</span></nav>
+      <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Privacidade</span></nav>
       <h1 className="text-3xl font-bold mb-6">Politica de Privacidade</h1>
       <div className="prose max-w-none text-gray-600 space-y-4 text-sm">
         <p><strong>Ultima atualizacao:</strong> Dezembro de 2026</p>
@@ -16,7 +16,7 @@ export default function Privacidade() {
         <h2 className="text-lg font-bold text-gray-900">4. Dados Calculados</h2>
         <p>As notas e medias calculadas existem apenas no seu navegador durante a sessao. Nada e armazenado ou transmitido.</p>
         <h2 className="text-lg font-bold text-gray-900">5. LGPD</h2>
-        <p>Em conformidade com a Lei 13.709/2018, nao realizamos tratamento de dados pessoais. Contato: <span className="text-emerald-600">contato@nota.itbooster.com.br</span>.</p>
+        <p>Em conformidade com a Lei 13.709/2018, nao realizamos tratamento de dados pessoais. Contato: <span className="text-amber-600">contato@nota.itbooster.com.br</span>.</p>
       </div>
     </div>
   );

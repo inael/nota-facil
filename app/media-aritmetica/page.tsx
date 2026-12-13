@@ -33,7 +33,7 @@ export default function MediaAritmetica() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Media Aritmetica</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Media Aritmetica</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Calculadora de Media Aritmetica Online</h1>
         <p className="text-gray-500 mb-6">Adicione suas notas e calcule a media simples, maior, menor nota e desvio padrao.</p>
@@ -45,8 +45,8 @@ export default function MediaAritmetica() {
               {notas.length > 2 && <button onClick={() => remove(i)} className="text-red-400 hover:text-red-600 text-lg">&times;</button>}
             </div>
           ))}
-          <button onClick={add} className="text-sm text-emerald-600 hover:underline">+ Adicionar nota</button>
-          <button onClick={calc} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={add} className="text-sm text-amber-600 hover:underline">+ Adicionar nota</button>
+          <button onClick={calc} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Calcular
           </button>
           {result && (
@@ -60,7 +60,7 @@ export default function MediaAritmetica() {
                 <div className="text-xs text-gray-500">Desvio Padrao</div>
               </div>
               <div className="text-center p-3 rounded-lg bg-gray-50 border">
-                <div className="text-2xl font-bold text-emerald-600">{result.maior}</div>
+                <div className="text-2xl font-bold text-amber-600">{result.maior}</div>
                 <div className="text-xs text-gray-500">Maior Nota</div>
               </div>
               <div className="text-center p-3 rounded-lg bg-gray-50 border">
@@ -78,8 +78,8 @@ export default function MediaAritmetica() {
           <p>A formula e simples: Media = (N1 + N2 + ... + Nn) / n. Para o desvio padrao, calculamos a raiz quadrada da media dos quadrados das diferencas entre cada nota e a media.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/media-ponderada" className="text-emerald-600 hover:underline">Media Ponderada</Link></li>
-            <li><Link href="/simulador-aprovacao" className="text-emerald-600 hover:underline">Simulador de Aprovacao</Link></li>
+            <li><Link href="/media-ponderada" className="text-amber-600 hover:underline">Media Ponderada</Link></li>
+            <li><Link href="/simulador-aprovacao" className="text-amber-600 hover:underline">Simulador de Aprovacao</Link></li>
           </ul>
         </section>
       </div>

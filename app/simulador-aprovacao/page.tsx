@@ -31,7 +31,7 @@ export default function SimuladorAprovacao() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Simulador de Aprovacao</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Simulador de Aprovacao</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Simulador de Aprovacao Online</h1>
         <p className="text-gray-500 mb-6">Descubra quanto voce precisa tirar na prova final para ser aprovado, considerando nota e frequencia.</p>
@@ -58,7 +58,7 @@ export default function SimuladorAprovacao() {
             <label className="block text-sm font-medium mb-1">Sua frequencia atual (%)</label>
             <input type="number" value={frequencia || ""} onChange={(e) => setFrequencia(parseFloat(e.target.value) || 0)} className="w-full border rounded-lg px-3 py-2 text-sm" min={0} max={100} />
           </div>
-          <button onClick={calc} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={calc} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Simular
           </button>
           {result && (
@@ -84,8 +84,8 @@ export default function SimuladorAprovacao() {
           <p>Atencao: mesmo que voce tire a nota necessaria na prova final, a reprovacao por frequencia (menos de 75% de presenca) nao pode ser revertida. Por isso, nosso simulador tambem verifica se sua frequencia esta dentro do minimo exigido.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/media-ponderada" className="text-emerald-600 hover:underline">Calculadora de Media Ponderada</Link></li>
-            <li><Link href="/media-aritmetica" className="text-emerald-600 hover:underline">Calculadora de Media Aritmetica</Link></li>
+            <li><Link href="/media-ponderada" className="text-amber-600 hover:underline">Calculadora de Media Ponderada</Link></li>
+            <li><Link href="/media-aritmetica" className="text-amber-600 hover:underline">Calculadora de Media Aritmetica</Link></li>
           </ul>
         </section>
       </div>

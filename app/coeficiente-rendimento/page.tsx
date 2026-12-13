@@ -39,7 +39,7 @@ export default function CoeficienteRendimento() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">CR / CRA</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">CR / CRA</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Calculadora de CR / CRA Online</h1>
         <p className="text-gray-500 mb-6">Calcule seu Coeficiente de Rendimento Academico adicionando disciplinas com nota e creditos.</p>
@@ -55,13 +55,13 @@ export default function CoeficienteRendimento() {
               {discs.length > 1 && <button onClick={() => remove(i)} className="text-red-400 hover:text-red-600 text-lg">&times;</button>}
             </div>
           ))}
-          <button onClick={add} className="text-sm text-emerald-600 hover:underline">+ Adicionar disciplina</button>
-          <button onClick={calc} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={add} className="text-sm text-amber-600 hover:underline">+ Adicionar disciplina</button>
+          <button onClick={calc} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Calcular CR
           </button>
           {result !== null && (
-            <div className="text-center p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
-              <div className="text-3xl font-bold text-emerald-700">{result}</div>
+            <div className="text-center p-4 bg-amber-50 border border-amber-200 rounded-lg">
+              <div className="text-3xl font-bold text-amber-700">{result}</div>
               <div className="text-sm text-gray-500">Coeficiente de Rendimento</div>
               <div className="text-xs text-gray-400 mt-1">Total: {discs.reduce((s, d) => s + d.creditos, 0)} creditos</div>
             </div>
@@ -75,8 +75,8 @@ export default function CoeficienteRendimento() {
           <p>A formula e: CR = Soma(Nota x Creditos) / Soma(Creditos). Quanto mais creditos uma disciplina tem, maior seu impacto no CR final. Por isso, e estrategico ter bom desempenho nas disciplinas com mais creditos.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/media-ponderada" className="text-emerald-600 hover:underline">Calculadora de Media Ponderada</Link></li>
-            <li><Link href="/simulador-aprovacao" className="text-emerald-600 hover:underline">Simulador de Aprovacao</Link></li>
+            <li><Link href="/media-ponderada" className="text-amber-600 hover:underline">Calculadora de Media Ponderada</Link></li>
+            <li><Link href="/simulador-aprovacao" className="text-amber-600 hover:underline">Simulador de Aprovacao</Link></li>
           </ul>
         </section>
       </div>

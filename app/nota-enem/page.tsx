@@ -48,7 +48,7 @@ export default function NotaEnem() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Nota ENEM</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Nota ENEM</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Simulador de Nota do ENEM Online</h1>
         <p className="text-gray-500 mb-6">Insira suas notas por area e veja a media simples e ponderada para cursos populares do SISU.</p>
@@ -59,13 +59,13 @@ export default function NotaEnem() {
               <input type="number" value={notas[a.id] || ""} onChange={(e) => update(a.id, e.target.value)} className="w-28 border rounded-lg px-3 py-2 text-sm" min={0} max={1000} />
             </div>
           ))}
-          <button onClick={() => setCalculado(true)} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={() => setCalculado(true)} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Calcular Notas
           </button>
           {calculado && (
             <div className="space-y-4">
-              <div className="text-center p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
-                <div className="text-3xl font-bold text-emerald-700">{mediaSimples()}</div>
+              <div className="text-center p-4 bg-amber-50 border border-amber-200 rounded-lg">
+                <div className="text-3xl font-bold text-amber-700">{mediaSimples()}</div>
                 <div className="text-sm text-gray-500">Media Simples (todas as areas com peso igual)</div>
               </div>
               <h3 className="font-bold text-sm">Media Ponderada por Curso (SISU)</h3>
@@ -89,8 +89,8 @@ export default function NotaEnem() {
           <p>A Redacao e avaliada por dois corretores independentes em cinco competencias, valendo de 0 a 200 pontos cada, totalizando ate 1000 pontos. E a unica prova que pode atingir nota zero (fuga ao tema, copia do texto motivador, ou texto com menos de 7 linhas).</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/media-ponderada" className="text-emerald-600 hover:underline">Calculadora de Media Ponderada</Link></li>
-            <li><Link href="/conversor-nota" className="text-emerald-600 hover:underline">Conversor de Notas</Link></li>
+            <li><Link href="/media-ponderada" className="text-amber-600 hover:underline">Calculadora de Media Ponderada</Link></li>
+            <li><Link href="/conversor-nota" className="text-amber-600 hover:underline">Conversor de Notas</Link></li>
           </ul>
         </section>
       </div>

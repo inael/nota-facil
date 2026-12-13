@@ -56,7 +56,7 @@ export default function ConversorNota() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Conversor de Notas</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Conversor de Notas</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Conversor de Notas Online</h1>
         <p className="text-gray-500 mb-6">Converta notas entre os sistemas brasileiro (0-10, 0-100), americano (A-F) e conceito (A-E).</p>
@@ -65,7 +65,7 @@ export default function ConversorNota() {
             <label className="block text-sm font-medium mb-1">Sistema de origem</label>
             <div className="flex flex-wrap gap-2">
               {(Object.keys(labels) as Sistema[]).map((s) => (
-                <button key={s} onClick={() => { setSistema(s); setValor(""); setResults(null); }} className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${sistema === s ? "bg-emerald-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}>
+                <button key={s} onClick={() => { setSistema(s); setValor(""); setResults(null); }} className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${sistema === s ? "bg-amber-600 text-white" : "bg-gray-100 text-gray-700 hover:bg-gray-200"}`}>
                   {labels[s]}
                 </button>
               ))}
@@ -76,13 +76,13 @@ export default function ConversorNota() {
             <input value={valor} onChange={(e) => setValor(e.target.value)} className="w-full border rounded-lg px-3 py-2 text-sm"
               placeholder={sistema === "br10" ? "Ex: 7.5" : sistema === "br100" ? "Ex: 75" : sistema === "us" ? "Ex: B+" : "Ex: B"} />
           </div>
-          <button onClick={convert} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={convert} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Converter
           </button>
           {results && (
             <div className="grid grid-cols-2 gap-3">
               {(Object.keys(labels) as Sistema[]).map((s) => (
-                <div key={s} className={`text-center p-3 rounded-lg border ${s === sistema ? "bg-emerald-50 border-emerald-200" : "bg-gray-50"}`}>
+                <div key={s} className={`text-center p-3 rounded-lg border ${s === sistema ? "bg-amber-50 border-amber-200" : "bg-gray-50"}`}>
                   <div className="text-2xl font-bold">{results[s]}</div>
                   <div className="text-xs text-gray-500">{labels[s]}</div>
                 </div>
@@ -98,8 +98,8 @@ export default function ConversorNota() {
           <p>O sistema de conceitos (A a E) e usado em algumas universidades federais brasileiras e em programas de pos-graduacao da CAPES. Cada conceito corresponde a uma faixa de desempenho, sendo A (excelente) a E (insuficiente).</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/nota-enem" className="text-emerald-600 hover:underline">Simulador Nota ENEM</Link></li>
-            <li><Link href="/coeficiente-rendimento" className="text-emerald-600 hover:underline">Calculadora de CR/CRA</Link></li>
+            <li><Link href="/nota-enem" className="text-amber-600 hover:underline">Simulador Nota ENEM</Link></li>
+            <li><Link href="/coeficiente-rendimento" className="text-amber-600 hover:underline">Calculadora de CR/CRA</Link></li>
           </ul>
         </section>
       </div>

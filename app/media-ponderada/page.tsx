@@ -38,7 +38,7 @@ export default function MediaPonderada() {
       }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
         <nav className="text-sm text-gray-500 mb-4">
-          <Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <span className="text-gray-700">Media Ponderada</span>
+          <Link href="/" className="hover:text-amber-600">Home</Link> &gt; <span className="text-gray-700">Media Ponderada</span>
         </nav>
         <h1 className="text-3xl font-bold mb-2">Calculadora de Media Ponderada Online</h1>
         <p className="text-gray-500 mb-6">Adicione suas materias, notas e pesos para calcular a media ponderada automaticamente.</p>
@@ -51,8 +51,8 @@ export default function MediaPonderada() {
               {items.length > 1 && <button onClick={() => remove(i)} className="text-red-400 hover:text-red-600 text-lg">&times;</button>}
             </div>
           ))}
-          <button onClick={add} className="text-sm text-emerald-600 hover:underline">+ Adicionar materia</button>
-          <button onClick={calc} className="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 rounded-lg transition-colors">
+          <button onClick={add} className="text-sm text-amber-600 hover:underline">+ Adicionar materia</button>
+          <button onClick={calc} className="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-3 rounded-lg transition-colors">
             Calcular Media
           </button>
           {result !== null && (
@@ -72,9 +72,9 @@ export default function MediaPonderada() {
           <p>A formula da media ponderada e: MP = (N1 x P1 + N2 x P2 + ... + Nn x Pn) / (P1 + P2 + ... + Pn), onde N e a nota e P e o peso de cada materia.</p>
           <h3 className="text-lg font-bold text-gray-900 mt-4">Veja tambem</h3>
           <ul className="list-disc pl-5 space-y-1">
-            <li><Link href="/media-aritmetica" className="text-emerald-600 hover:underline">Calculadora de Media Aritmetica</Link></li>
-            <li><Link href="/coeficiente-rendimento" className="text-emerald-600 hover:underline">Calculadora de CR/CRA</Link></li>
-            <li><Link href="/simulador-aprovacao" className="text-emerald-600 hover:underline">Simulador de Aprovacao</Link></li>
+            <li><Link href="/media-aritmetica" className="text-amber-600 hover:underline">Calculadora de Media Aritmetica</Link></li>
+            <li><Link href="/coeficiente-rendimento" className="text-amber-600 hover:underline">Calculadora de CR/CRA</Link></li>
+            <li><Link href="/simulador-aprovacao" className="text-amber-600 hover:underline">Simulador de Aprovacao</Link></li>
           </ul>
         </section>
       </div>

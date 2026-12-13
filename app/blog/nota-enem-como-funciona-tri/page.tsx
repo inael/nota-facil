@@ -6,7 +6,7 @@ export default function Artigo() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: "Nota do ENEM: Como Funciona a TRI", datePublished: "2026-11-28", author: { "@type": "Organization", name: "NotaFacil" } }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
-        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <Link href="/blog" className="hover:text-emerald-600">Blog</Link> &gt; <span className="text-gray-700">Nota ENEM e TRI</span></nav>
+        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">Nota ENEM e TRI</span></nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">28/11/2026</time>
           <h1 className="text-3xl font-bold mt-2 mb-4">Nota do ENEM: Como Funciona a Teoria de Resposta ao Item (TRI)</h1>
@@ -22,12 +22,12 @@ export default function Artigo() {
           <h2 className="text-xl font-bold text-gray-900 mt-6">Dicas para maximizar sua nota com a TRI</h2>
           <p className="text-gray-600">Primeira regra: nao chute indiscriminadamente. A TRI detecta padroes incoerentes. Segunda: resolva primeiro as questoes que voce domina, garantindo acertos consistentes. Terceira: nas questoes que voce nao sabe, tente eliminar alternativas antes de marcar. Quarta: nao deixe questoes em branco, pois em branco vale zero enquanto uma resposta tem chance de acerto. A estrategia ideal e mostrar ao modelo que voce tem conhecimento solido nas questoes compativeis com seu nivel.</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Simule sua nota</h2>
-          <p className="text-gray-600">Use o <Link href="/nota-enem" className="text-emerald-600 hover:underline">Simulador de Nota do ENEM</Link> do NotaFacil para estimar sua media simples e ponderada para diferentes cursos. Gratuito e sem cadastro.</p>
+          <p className="text-gray-600">Use o <Link href="/nota-enem" className="text-amber-600 hover:underline">Simulador de Nota do ENEM</Link> do NotaFacil para estimar sua media simples e ponderada para diferentes cursos. Gratuito e sem cadastro.</p>
         </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/como-calcular-media-ponderada" className="text-emerald-600 hover:underline text-sm">&larr; Anterior: Media Ponderada</Link>
-          <Link href="/blog/coeficiente-rendimento-o-que-e" className="text-emerald-600 hover:underline text-sm">Proximo: CR/CRA &rarr;</Link>
+          <Link href="/blog/como-calcular-media-ponderada" className="text-amber-600 hover:underline text-sm">&larr; Anterior: Media Ponderada</Link>
+          <Link href="/blog/coeficiente-rendimento-o-que-e" className="text-amber-600 hover:underline text-sm">Proximo: CR/CRA &rarr;</Link>
         </div>
       </div>
     </>

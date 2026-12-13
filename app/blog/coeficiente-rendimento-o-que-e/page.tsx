@@ -6,7 +6,7 @@ export default function Artigo() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "Article", headline: "CR/CRA: O Que E e Como Calcular", datePublished: "2026-11-25", author: { "@type": "Organization", name: "NotaFacil" } }) }} />
       <div className="max-w-2xl mx-auto px-4 py-10">
-        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-emerald-600">Home</Link> &gt; <Link href="/blog" className="hover:text-emerald-600">Blog</Link> &gt; <span className="text-gray-700">CR/CRA</span></nav>
+        <nav className="text-sm text-gray-500 mb-4"><Link href="/" className="hover:text-amber-600">Home</Link> &gt; <Link href="/blog" className="hover:text-amber-600">Blog</Link> &gt; <span className="text-gray-700">CR/CRA</span></nav>
         <article className="prose max-w-none">
           <time className="text-xs text-gray-400">25/11/2026</time>
           <h1 className="text-3xl font-bold mt-2 mb-4">CR/CRA: O Que E, Como Calcular e Por Que Importa</h1>
@@ -20,19 +20,19 @@ export default function Artigo() {
           <h2 className="text-xl font-bold text-gray-900 mt-6">Estrategias para melhorar o CR</h2>
           <p className="text-gray-600">Primeira estrategia: priorize as disciplinas com mais creditos, pois elas tem maior impacto. Segunda: evite trancar disciplinas em que voce ja tem nota boa, pois a nota so conta se voce concluir. Terceira: cuidado com reprovacoes, especialmente em disciplinas pesadas, pois a nota zero com muitos creditos derruba drasticamente o CR. Quarta: se sua universidade permite refazer disciplinas para melhorar nota, considere refazer aquelas com muitos creditos e nota baixa.</p>
           <h2 className="text-xl font-bold text-gray-900 mt-6">Calcule agora</h2>
-          <p className="text-gray-600">Use a <Link href="/coeficiente-rendimento" className="text-emerald-600 hover:underline">Calculadora de CR/CRA</Link> do NotaFacil. Adicione suas disciplinas com notas e creditos e veja seu coeficiente instantaneamente. Gratuito e sem cadastro.</p>
+          <p className="text-gray-600">Use a <Link href="/coeficiente-rendimento" className="text-amber-600 hover:underline">Calculadora de CR/CRA</Link> do NotaFacil. Adicione suas disciplinas com notas e creditos e veja seu coeficiente instantaneamente. Gratuito e sem cadastro.</p>
         
         {/* Ferramentas relacionadas */}
-        <div className="mt-8 p-6 bg-emerald-50 rounded-xl border border-emerald-200">
+        <div className="mt-8 p-6 bg-amber-50 rounded-xl border border-amber-200">
           <h3 className="text-sm font-semibold text-gray-900 uppercase tracking-wider mb-3">Explore outras ferramentas gratuitas</h3>
           <div className="flex flex-wrap gap-2">
-            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+            <a href="https://calcula-facil-ckd.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-amber-600 hover:underline transition-colors">
               CalculaFacil <span className="text-gray-400">- Calculadoras financeiras</span>
             </a>
-            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+            <a href="https://data-facil.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-amber-600 hover:underline transition-colors">
               DataFacil <span className="text-gray-400">- Calculadoras de datas</span>
             </a>
-            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-emerald-600 hover:underline transition-colors">
+            <a href="https://texto-facil-9h3.pages.dev" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white border border-gray-200 text-sm text-amber-600 hover:underline transition-colors">
               TextoFacil <span className="text-gray-400">- Ferramentas de texto</span>
             </a>
           </div>
@@ -40,8 +40,8 @@ export default function Artigo() {
       </article>
         <MultiAd />
         <div className="mt-8 flex justify-between">
-          <Link href="/blog/nota-enem-como-funciona-tri" className="text-emerald-600 hover:underline text-sm">&larr; Anterior: TRI do ENEM</Link>
-          <Link href="/blog/sistemas-notas-brasil-eua" className="text-emerald-600 hover:underline text-sm">Proximo: Brasil vs EUA &rarr;</Link>
+          <Link href="/blog/nota-enem-como-funciona-tri" className="text-amber-600 hover:underline text-sm">&larr; Anterior: TRI do ENEM</Link>
+          <Link href="/blog/sistemas-notas-brasil-eua" className="text-amber-600 hover:underline text-sm">Proximo: Brasil vs EUA &rarr;</Link>
         </div>
       </div>
     </>
