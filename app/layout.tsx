@@ -23,6 +23,7 @@ export const metadata: Metadata = {
   robots: { index: true, follow: true },
   metadataBase: new URL("https://nota.itbooster.com.br"),
   alternates: { canonical: "/" },
+  icons: { icon: '/favicon.svg' },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
